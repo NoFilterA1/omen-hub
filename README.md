@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="images/logo.svg" width="120" alt="OMEN Hub Logo">
+  <img src="images/banner.svg" width="100%" alt="OMEN Hub for Linux: GPU modes, fan curves, sensors and keyboard RGB in one window">
 </p>
-
-<h1 align="center">OMEN Hub for Linux</h1>
 
 <p align="center">
   A modern, lightweight GUI replacement for HP OMEN Gaming Hub on Linux.<br>
